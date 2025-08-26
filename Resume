@@ -1,0 +1,176 @@
+##Resume##
+%-------------------------
+% Resume in Latex
+% Author : Prathamesh Mohite
+% Website: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+% Removed \titlespacing* as it can sometimes cause unexpected layout shifts
+
+%-------------------------
+% Custom commands (MODIFIED: Removed \item from \resumeSubheading definition)
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-7pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt} % This \item is now added explicitly before calling this command
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}} % Corrected: Removed extra ']'
+\newcommand{\resumeItemListStart}{\begin{itemize} \itemsep 0em}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-7pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+    \textbf{\Huge Prathibha Nekkanti} \\ \vspace{1pt}
+    Philadelphia, US 19061 \textperiodcentered \ +1 (445) 444-5413 \textperiodcentered \ \href{mailto:prathibha.rvim22@gmail.com}{prathibha.rvim22@gmail.com} \\
+    \href{https://github.com/Prathibha2416}{GitHub} \textperiodcentered \ \href{https://www.linkedin.com/in/prathibha-n-434b25205/}{LinkedIn} \textperiodcentered \ \href{https://bold.pro/my/prathibha-nekkanti-250521112625/534r}{Website}
+\end{center}
+\vspace{-10pt} % Adjust space after header
+
+%-----------PROFESSIONAL SUMMARY-----------------
+\section{\textbf{Professional Summary}}
+\resumeItemListStart
+    \item Detail-oriented Data Science professional with proven hands-on experience in financial data analysis, SQL reporting, and Python-based automation, including the conceptual design and implementation of an automated financial reporting workflow using Python and Dagster concepts.
+    \item Proficient in data transformation, validation, and insightful visualization using key tools like Python (Pandas, NumPy, Scikit-learn), SQL (advanced queries), Power BI, and Tableau.
+    \item Successfully leveraged data to drive insights in projects such as complex SQL Data Analysis on Chicago Datasets and comprehensive time-series stock analysis for Tesla and GameStop.
+    \item Adaptable and collaborative, with experience in OTBI reporting support and ongoing development in Cloud Machine Learning solutions on Microsoft Azure.
+\resumeItemListEnd
+
+%-----------EXPERIENCE-----------------
+\section{\textbf{Experience}}
+\resumeSubHeadingListStart
+    \item \resumeSubheading % ADDED \item here
+      {Associate Developer}{New Albany, OH}
+      {Enterprise Management Systems Inc.}{Feb 2025 - May 2025 (Expected)} % Clarified expected dates
+      \resumeItemListStart
+        \item Designed and implemented a conceptual automated financial reporting workflow using \textbf{Python} and \textbf{Dagster} concepts, collaborating with stakeholders to define requirements.
+        \item Practiced data transformation using Kaggle datasets to simulate real-world reporting scenarios, applying robust validation logic to handle inconsistencies and missing values.
+        \item Documented project findings and delivered structured reports following \textbf{Action Research methodology}, effectively communicating complex technical concepts to non-technical stakeholders.
+        \item Remote
+      \resumeItemListEnd
+
+    \item \resumeSubheading % ADDED \item here
+      {Staff Consultant}{Bangalore, India}
+      {Oracle}{Jan 2022 - Jan 2023}
+      \resumeItemListStart
+        \item Supported \textbf{Oracle Transactional Business Intelligence (OTBI)} reporting tasks, assisting in data extraction and validation activities within a collaborative team environment.
+        \item Collaborated closely with team members to learn reporting structures and business requirements, demonstrating strong teamwork and adaptability as an \textbf{OTBI \& Business Intelligence Analyst}.
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{\textbf{Education}}
+\resumeSubHeadingListStart
+    \item \resumeSubheading % ADDED \item here
+      {Wilmington University}{Wilmington, DE}
+      {Master of Science: Information Systems Technologies - Information Assurance}{Aug 2023 -- May 2025}
+        \resumeItemListStart
+        \item {GPA: 3.60/4.00}
+        \item {Relevant Coursework: Information Assurance Integration, Cloud Management, Data Communication and Networking.}
+        \resumeItemListEnd
+
+    \item \resumeSubheading % ADDED \item here
+      {Rashtriya Vidyalaya Institute of Management (RVIM)}{Bengaluru, India}
+      {MBA: Business Analytics and Marketing}{Jan 2021 -- Oct 2022}
+        \resumeItemListStart
+        \item {GPA: 7.00/10.00}
+        \item {Relevant Coursework: Business Analytics, Big Data Analytics, Marketing Analytics.}
+        \item {\textbf{Marketing Event Organizer}: Successfully led the planning and execution of marketing events, coordinating teams and resources to achieve objectives.}
+        \resumeItemListEnd
+
+    \item \resumeSubheading % ADDED \item here
+      {Bellary Institute of Technology And Management (BITM)}{Bellary, Karnataka}
+      {Bachelor of Technology: Computer Science Engineering}{Aug 2015 -- May 2019}
+        \resumeItemListStart
+        \item {GPA: 6.24/10}
+        \item {Relevant Coursework: Database Management Systems, Data Structures, Software Networks, Operating Systems, Entrepreneurship, Cyber Security and Cloud Computing.}
+        \item {\textbf{Event Organizer}: Organized and managed student events, demonstrating strong organizational and logistical project management skills.}
+        \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+%-------------Skills-----------------
+\section{\textbf{Skills}}
+\begin{itemize}[leftmargin=*,labelsep=0.5em,itemsep=0pt,topsep=0pt,parsep=0pt]
+\item \textbf{Programming Languages:} Python, SQL, R, C, Java, C++, HTML, JavaScript
+\item \textbf{Libraries & Frameworks:} Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Folium, Plotly, Dash, TensorFlow, PyTorch, OpenPyXL, PySpark
+\item \textbf{Databases:} SQL (Advanced Queries, Joins, Subqueries, Views, Transactions)
+\item \textbf{Tools & Platforms:} Jupyter Notebooks, Excel, Tableau, Visual Studio, RStudio, Git/GitHub, Microsoft Azure (Azure ML, Azure Databricks), Dagster (Conceptual)
+\item \textbf{Soft Skills:} Team Collaboration, Communication, Problem-Solving, Adaptability, Analytical Thinking, Storytelling
+\end{itemize}
+
+%-----------PROJECTS-----------------
+\section{\textbf{Projects}}
+\resumeItemListStart
+    \item \textbf{Tesla and GameStop Stock Analysis:} Performed time-series analysis on Tesla and GameStop stock data using \textbf{Python} and \textbf{Jupyter Notebooks}. Conducted data cleaning, visualization, and financial trend analysis to derive market insights.
+    \item \textbf{VS ETL Project:} Developed a robust \textbf{Python-based ETL pipeline} to extract, transform, and load diverse datasets. Optimized data flow and ensured data integrity for subsequent analysis.
+    \item \textbf{SQL Data Analysis - Chicago Datasets:} Developed advanced \textbf{SQL queries} leveraging joins, subqueries, views, and stored procedures for complex data analysis. Extracted actionable insights from large public datasets.
+    \item \textbf{Used Car Price Prediction & Model Evaluation:} Developed and rigorously evaluated \textbf{machine learning models} for used car price prediction using \textbf{Python (Scikit-learn, Pandas)}. Optimized models for predictive accuracy and robustness.
+    \item \textbf{Immigration Data Analysis & Visualization:} Conducted comprehensive data cleaning, transformation, and visualization using \textbf{Pandas} and \textbf{Matplotlib} to analyze historical global immigration trends and patterns.
+    \item \textbf{Australia Wildfire Analysis & Interactive Dashboard:} Performed in-depth analysis of Australian wildfire data, leveraging \textbf{Matplotlib}, \textbf{Seaborn}, and \textbf{Folium} for visualization, and developing an interactive dashboard with \textbf{Dash} and \textbf{Plotly} for dynamic insights.
+    \item \textbf{Rainfall Prediction Classifier:} Built and optimized a machine learning classifier using \textbf{Random Forest} and \textbf{Logistic Regression} to predict rainfall based on historical weather data, including feature engineering and comprehensive model evaluation.
+    \item \textbf{Cloud Machine Learning Solution Development on Azure:} *Ongoing:* Designing and implementing end-to-end machine learning solutions on \textbf{Microsoft Azure}, encompassing data preparation, model training, and MLOps for cloud-scale deployment.
+\resumeItemListEnd
+
+%-----------CERTIFICATIONS-----------------
+\section{\textbf{Certifications}}
+\resumeItemListStart
+    \item IBM Data Science Professional Certificate
+    \item Microsoft Certified: Azure Data Scientist Associate (DP-100) Professional Certificate (In Progress)
+\resumeItemListEnd
+
+\end{document}
